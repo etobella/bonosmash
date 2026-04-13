@@ -11,7 +11,7 @@ tests_require = [
     'mock==2.0.0',
     'pretend==1.0.8',
     'pytest-cov==2.5.1',
-    'pytest==3.1.3',
+    'pytest==9.0.3',
     'isort==4.2.5',
     'flake8==3.3.0',
     'flake8-blind-except==0.1.1',
